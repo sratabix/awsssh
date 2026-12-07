@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Removed the "Retry dropped forwards" setting.
+
 ## v1.0.8
 
 - Retry dropped forwards automatically, from Settings.
