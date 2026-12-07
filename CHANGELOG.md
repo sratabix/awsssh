@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v1.0.9
 
 - Removed the "Retry dropped forwards" setting.
 
