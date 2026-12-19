@@ -70,7 +70,7 @@ jobs:
 
       - name: Scan the release zip with VirusTotal
         if: env.VT_API_KEY != ''
-        uses: crazy-max/ghaction-virustotal@v5.0.0
+        uses: crazy-max/ghaction-virustotal@v5.1.0
         with:
           vt_api_key: ${{ secrets.VT_API_KEY }}
           files: ${{ steps.build.outputs.zip }}
